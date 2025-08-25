@@ -1,12 +1,11 @@
 <p align="center">
-  <img src="URL_LOGO_DISINI.png" alt="Flowork Logo" width="150"/>
+  <img src="URL_TO_YOUR_LOGO.png" alt="Flowork Logo" width="150"/>
 </p>
 
 <h1 align="center">Flowork Synapse</h1>
 
 <p align="center">
-  <strong>Weaving Intelligence into Automation.</strong><br/>
-  <em>(Merajut Kecerdasan dalam Otomasi)</em>
+  <strong>Weaving Intelligence into Automation.</strong>
 </p>
 
 <p align="center">
@@ -18,110 +17,110 @@
 
 ---
 
-### 👋 Selamat Datang di Flowork!
+### 👋 Welcome to Flowork!
 
-Pernahkah kamu membayangkan bisa membangun automasi yang rumit semudah menggambar diagram alur? Flowork adalah jawaban dari imajinasi itu. Ini adalah **Platform Orkestrasi Alur Kerja Visual** generasi baru yang dirancang untuk mengubah ide-ide paling liar menjadi automasi yang elegan dan efisien, langsung dari kanvas digital.
+Have you ever imagined building complex automations as easily as drawing a flowchart? Flowork is the answer to that imagination. It is a new generation **Visual Workflow Orchestration Platform** designed to transform the wildest ideas into elegant and efficient automations, directly from a digital canvas.
 
-Lupakan skrip yang berantakan dan baris kode yang tak berujung. Dengan Flowork, kamu adalah sang arsitek. Rancang, hubungkan, dan jalankan alur kerja yang mencakup *web scraping*, interaksi AI, manajemen file, penjadwalan, dan bahkan mengontrol aplikasi lain di komputermu. Flowork bukan sekadar alat, ini adalah ekosistem untuk kreativitas otomasi tanpa batas.
+Forget messy scripts and endless lines of code. With Flowork, you are the architect. Design, connect, and run workflows that encompass *web scraping*, AI interactions, file management, scheduling, and even controlling other applications on your computer. Flowork is not just a tool; it's an ecosystem for limitless automation creativity.
 
-### ✨ Demonstrasi Singkat
+### ✨ Quick Demonstration
 
-**(SANGAT DISARANKAN: Buat GIF yang menunjukkan proses drag-and-drop node, menghubungkannya, dan menjalankan workflow sederhana. Ini akan jadi daya tarik utama!)**
+**(HIGHLY RECOMMENDED: Create a GIF showcasing the process of dragging and dropping nodes, connecting them, and running a simple workflow. This will be a major attraction!)**
 
-![Demo Flowork](URL_GIF_DEMO_DISINI.gif)
+![Flowork Demo](URL_TO_YOUR_DEMO_GIF.gif)
 
-### 🤔 Apa itu Flowork?
+### 🤔 What is Flowork?
 
-Flowork adalah platform *open-core* yang memungkinkan siapa saja, dari pemula hingga developer ahli, untuk membangun automasi yang kuat secara visual. Intinya, kamu tidak lagi "menulis" automasi, kamu "mendesain"-nya.
+Flowork is an *open-core* platform that enables anyone, from beginners to expert developers, to build powerful automations visually. In essence, you no longer "write" automation; you "design" it.
 
-Platform ini bersifat **portabel dan siap pakai**, dibundel dengan environment Python-nya sendiri, sehingga kamu tidak perlu pusing dengan instalasi yang rumit. Cukup unduh, ekstrak, dan jalankan.
+The platform is **portable and ready-to-use**, bundled with its own Python environment, so you don't have to worry about complex installations. Just download, extract, and run.
 
-### 🚀 Fitur Unggulan
+### 🚀 Key Features
 
-Flowork hadir dengan serangkaian fitur canggih yang siap digunakan:
+Flowork comes with a suite of advanced features ready to go:
 
-* **🎨 Editor Visual Intuitif:** Rancang alur kerja dengan mudah menggunakan *drag-and-drop interface*. Hubungkan node untuk menciptakan logika yang kompleks tanpa satu baris kode pun.
-* **🧩 Arsitektur Nano-Modular:** Konsep revolusioner di mana bahkan beberapa layanan inti Flowork sendiri dibangun menggunakan alur kerja visual. Ini memberikan tingkat kustomisasi yang belum pernah ada sebelumnya.
-* **⏰ Otomasi Berbasis Pemicu (Triggers):** Jalankan alur kerja secara otomatis sebagai respons terhadap berbagai peristiwa:
-    * **Waktu & Jadwal (Cron):** "Jalankan setiap jam 9 pagi."
-    * **Perubahan File:** "Jika ada file baru di folder 'Downloads'..."
-    * **Proses Aplikasi:** "Jika Photoshop.exe dibuka..."
-    * **Event Internal:** "Jika workflow A selesai, jalankan workflow B."
-* **🤖 Hub Kecerdasan Buatan (AI):** Flowork dirancang dengan AI sebagai warga kelas satu.
-    * Hubungkan ke provider AI eksternal seperti **Google Gemini**.
-    * Jalankan **model AI lokal (GGUF & Hugging Face)** untuk privasi dan kecepatan maksimum, termasuk untuk *image generation* (Stable Diffusion) dan *text generation*.
-* **🧠 Agen AI Otonom:** Fitur paling canggih kami! Gunakan **Agent Host** untuk mendelegasikan tujuan tingkat tinggi kepada AI. Berikan "otak" (model AI), "alat" (modul lain), dan "misi", lalu biarkan agen tersebut secara mandiri mencari cara untuk menyelesaikannya.
-* **🌍 Ekosistem yang Dapat Diperluas:** Dengan sistem "Kontrak API" yang jelas, siapapun bisa membuat dan berbagi:
-    * **Modul:** Blok logika/aksi baru.
-    * **Plugin:** Menambah fungsionalitas inti.
-    * **Widget:** Komponen UI untuk dashboard kustom.
-    * **Pemicu (Triggers):** Cara baru untuk memulai alur kerja.
-* **🔒 Kompilasi & Keamanan Kode:** Lindungi kekayaan intelektualmu dengan **Nuitka Compiler** terintegrasi, yang mengubah skrip Python menjadi file terkompilasi yang aman.
-* **📦 Portabel & Siap Pakai:** Tidak perlu instalasi Python. Unduh ZIP, ekstrak, dan langsung jalankan `launcher.exe`.
+* **🎨 Intuitive Visual Editor:** Easily design workflows using a drag-and-drop interface. Connect nodes to create complex logic without a single line of code.
+* **🧩 Nano-Modular Architecture:** A revolutionary concept where even some of Flowork's core services are built using visual workflows. This provides an unprecedented level of customization.
+* **⏰ Trigger-Based Automation:** Automatically run workflows in response to various events:
+    * **Time & Schedule (Cron):** "Run every morning at 9 AM."
+    * **File Changes:** "If a new file appears in the 'Downloads' folder..."
+    * **Application Processes:** "If Photoshop.exe is opened..."
+    * **Internal Events:** "If workflow A finishes, run workflow B."
+* **🤖 Artificial Intelligence (AI) Hub:** Flowork is designed with AI as a first-class citizen.
+    * Connect to external AI providers like **Google Gemini**.
+    * Run **local AI models (GGUF & Hugging Face)** for maximum privacy and speed, including for *image generation* (Stable Diffusion) and *text generation*.
+* **🧠 Autonomous AI Agents:** Our most advanced feature! Use the **Agent Host** to delegate high-level objectives to an AI. Give it a "brain" (AI model), "tools" (other modules), and a "mission," then let the agent autonomously figure out how to complete it.
+* **🌍 Extensible Ecosystem:** With a clear "API Contract" system, anyone can create and share:
+    * **Modules:** New logic/action blocks.
+    * **Plugins:** Add core functionality to the UI or backend.
+    * **Widgets:** UI components for custom dashboards.
+    * **Triggers:** New ways to start workflows.
+* **🔒 Code Compilation & Security:** Protect your intellectual property with the integrated **Nuitka Compiler**, which transforms Python scripts into secure, compiled files.
+* **📦 Portable & Ready-to-Go:** No Python installation required. Download the ZIP, extract, and run `launcher.exe` directly.
 
-### 🏛️ Filosofi & Konsep Inti
+### 🏛️ Philosophy & Core Concepts
 
-Flowork dibangun di atas beberapa prinsip arsitektur yang kuat:
+Flowork is built on several powerful architectural principles:
 
-1.  **Visual-First:** Keyakinan bahwa logika yang kompleks bisa lebih mudah dipahami dan dikelola secara visual.
-2.  **Modularitas Total:** Setiap fungsionalitas dipecah menjadi komponen independen (Modul, Plugin, Widget) dengan "kontrak" yang jelas, membuatnya sangat stabil dan mudah dikembangkan.
-3.  **Nano-Modular Core:** Kami membawa modularitas ke tingkat ekstrem. Beberapa layanan inti Flowork (seperti manajemen preset) itu sendiri adalah alur kerja visual, yang kami sebut "Nano-Modules". Ini berarti logika inti aplikasi itu sendiri bisa dimodifikasi secara visual.
-4.  **AI as a First-Class Citizen:** AI bukan fitur tambahan, melainkan bagian integral dari arsitektur. Dari *router* cerdas hingga agen otonom, Flowork dirancang untuk menjadi platform orkestrasi AI.
+1.  **Visual-First:** The belief that complex logic can be more easily understood and managed visually.
+2.  **Total Modularity:** Every function is broken down into independent components (Modules, Plugins, Widgets) with clear "contracts," making the system highly stable and easy to extend.
+3.  **Nano-Modular Core:** We take modularity to the extreme. Some of Flowork's core services (like preset management) are themselves visual workflows, which we call "Nano-Modules." This means the application's core logic can be modified visually.
+4.  **AI as a First-Class Citizen:** AI is not an add-on; it's an integral part of the architecture. From intelligent routers to autonomous agents, Flowork is designed to be an AI orchestration platform.
 
-### ⚙️ Instalasi & Memulai (Getting Started)
+### ⚙️ Installation & Getting Started
 
-Memulai Flowork sangat mudah:
+Getting started with Flowork is incredibly easy:
 
-1.  Buka halaman **[Releases](URL_HALAMAN_RELEASES_GITHUB_DISINI)**.
-2.  Unduh file `.zip` yang sesuai untuk sistem operasimu (misal: `Flowork-Windows-v1.0.zip`).
-3.  Ekstrak file ZIP ke lokasi mana pun di komputermu.
-4.  Jalankan `launcher.exe` (atau file launcher yang sesuai). Selesai!
+1.  Go to the **[Releases](URL_TO_GITHUB_RELEASES_PAGE)** page.
+2.  Download the `.zip` file for your operating system (e.g., `Flowork-Windows-v1.0.zip`).
+3.  Extract the ZIP file to any location on your computer.
+4.  Run `launcher.exe` (or the appropriate launcher file). That's it!
 
-Aplikasi akan menyiapkan environment-nya sendiri saat pertama kali dijalankan.
+The application will set up its own environment on the first run.
 
-### 🎓 Tutorial Singkat: "Hello, Automasi!"
+### 🎓 Quick Tutorial: "Hello, Automation!"
 
-Mari buat alur kerja pertamamu dalam 60 detik:
+Let's create your first workflow in 60 seconds:
 
-1.  Di panel **Toolbox Logika**, seret node **"Set Variables / START"** ke kanvas.
-2.  Di panel **Toolbox Plugin**, seret node **"Tampilkan Output (Popup)"** ke kanvas.
-3.  Klik pada titik output di sisi kanan node START, lalu seret garis koneksi ke titik input di sisi kiri node Popup.
-4.  Klik tombol **"Run Workflow"**.
-5.  Sebuah popup akan muncul menampilkan data awal. Selamat, kamu baru saja membuat automasi pertamamu!
+1.  In the **Logic Toolbox** panel, drag the **"Set Variables / START"** node onto the canvas.
+2.  In the **Plugin Toolbox** panel, drag the **"Show Output (Popup)"** node onto the canvas.
+3.  Click on the output port on the right side of the START node, then drag a connection line to the input port on the left side of the Popup node.
+4.  Click the **"Run Workflow"** button.
+5.  A popup will appear displaying the initial data. Congratulations, you've just created your first automation!
 
-### 🗺️ Memahami Ekosistem Flowork
+### 🗺️ Understanding the Flowork Ecosystem
 
-Flowork terdiri dari beberapa jenis komponen yang bisa diperluas:
+Flowork consists of several types of extensible components:
 
-| Tipe Komponen | Deskripsi                                                              | Contoh                                       |
-| :-------------- | :--------------------------------------------------------------------- | :------------------------------------------- |
-| **Modul** | Blok bangunan utama untuk logika dan aksi di dalam alur kerja.         | `If Condition`, `Web Scraper`, `Email Sender`  |
-| **Plugin** | Menambahkan fungsionalitas baru ke UI atau backend Flowork.            | `System Diagnostics`, `AI Brain Provider`      |
-| **Widget** | Komponen UI yang dapat ditambahkan ke dashboard untuk interaksi.       | `Log Viewer`, `Prompt Sender`, `Toolbox`       |
-| **Pemicu** | Mendengarkan peristiwa (event) dan memulai alur kerja secara otomatis. | `Cron Trigger`, `File System Trigger`        |
-| **AI Provider** | "Driver" yang menghubungkan Flowork ke berbagai model AI.              | `Google Gemini`, `Local GGUF Model`          |
+| Component Type | Description                                                               | Examples                                    |
+| :------------- | :------------------------------------------------------------------------ | :------------------------------------------ |
+| **Module** | The primary building blocks for logic and actions within a workflow.      | `If Condition`, `Web Scraper`, `Email Sender` |
+| **Plugin** | Adds new functionality to the Flowork UI or backend.                      | `System Diagnostics`, `AI Brain Provider`   |
+| **Widget** | UI components that can be added to dashboards for interaction.            | `Log Viewer`, `Prompt Sender`, `Toolbox`      |
+| **Trigger** | Listens for events and starts workflows automatically.                    | `Cron Trigger`, `File System Trigger`       |
+| **AI Provider**| "Drivers" that connect Flowork to various AI models.                      | `Google Gemini`, `Local GGUF Model`         |
 
-### 💻 Untuk Para Developer (Contributing)
+### 💻 For Developers (Contributing)
 
-Kami sangat terbuka untuk kontribusi! Cara terbaik untuk mulai adalah dengan membuat modulmu sendiri.
+We welcome contributions! The best way to start is by creating your own module.
 
-* **Module Factory (Generator):** Cara termudah! Buka tab "Developer" -> "Open Module Factory" di dalam Flowork. Kamu bisa merancang UI properti dan logika `execute` secara visual, dan Flowork akan men-generate semua *boilerplate code* untukmu!
-* **Dokumentasi:** Kami sedang dalam proses membangun dokumentasi lengkap. Untuk sementara, silakan jelajahi kode modul yang ada di folder `modules/` untuk memahami strukturnya.
-* **Alur Kontribusi:**
-    1.  *Fork* repositori ini.
-    2.  Buat *branch* baru (`git checkout -b fitur/nama-fitur-keren`).
-    3.  Lakukan perubahanmu.
-    4.  *Commit* perubahanmu (`git commit -m 'Menambahkan fitur keren'`).
-    5.  *Push* ke branch-mu (`git push origin fitur/nama-fitur-keren`).
-    6.  Buat *Pull Request*.
+* **Module Factory (Generator):** The easiest way! Open the "Developer" -> "Open Module Factory" tab inside Flowork. You can visually design the property UI and the `execute` logic, and Flowork will generate all the boilerplate code for you!
+* **Documentation:** We are in the process of building comprehensive documentation. In the meantime, please explore the code of existing modules in the `modules/` folder to understand the structure.
+* **Contribution Flow:**
+    1.  Fork this repository.
+    2.  Create a new branch (`git checkout -b feature/awesome-new-feature`).
+    3.  Make your changes.
+    4.  Commit your changes (`git commit -m 'Add some awesome feature'`).
+    5.  Push to your branch (`git push origin feature/awesome-new-feature`).
+    6.  Open a Pull Request.
 
-### 📜 Lisensi
+### 📜 License
 
-Proyek ini dilisensikan di bawah Lisensi [MIT](LICENSE.md) - lihat file `LICENSE.md` untuk detailnya.
+This project is licensed under the [MIT](LICENSE.md) License - see the `LICENSE.md` file for details.
 
-### 💬 Terhubung Dengan Kami
+### 💬 Get in Touch
 
 * **Awenk Audico** (Lead Developer) - [sahidinaola@gmail.com](mailto:sahidinaola@gmail.com)
-* **Website Proyek:** [www.teetah.art](https://www.teetah.art)
+* **Project Website:** [www.teetah.art](https://www.teetah.art)
 
-Dibuat dengan ❤️ dan ribuan baris kode di Indonesia.
+Made with ❤️ and thousands of lines of code in Indonesia.
